@@ -47,3 +47,5 @@ Temporary Items
 .apdisk
 
 .idea
+config.bat
+node_modules
