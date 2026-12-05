@@ -105,6 +105,7 @@
     - [Brandon-E-Ramirez](/templates/Brandon-E-Ramirez.md)
     - [BrantLauro](/templates/BrantLauro.md)
     - [BRdhanani](/templates/BRdhanani.md)
+    - [BrunoTanabe](/templates/BrunoTanabe.md)
     - [bugahontas](/templates/bugahontas.md)
     - [brightkut](/templates/brightkut.md)
     - [beyzaerf](/templates/beyzaerf.md)
