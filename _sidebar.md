@@ -414,6 +414,7 @@
     - [tanaytoshniwal](/templates/tanaytoshniwal.md)
     - [tanyagupta0201](/templates/tanyagupta0201.md)
     - [TanZng](/templates/TanZng.md)
+    - [Taresu](/templates/Taresu.md)
     - [taulantxhakli](/templates/taulantxhakli.md)
     - [techytushar](/templates/techytushar.md)
     - [TekyaygilFethi](/templates/TekyaygilFethi.md)
