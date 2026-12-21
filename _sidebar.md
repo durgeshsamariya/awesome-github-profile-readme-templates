@@ -237,6 +237,7 @@
     - [KasRoudra](/templates/KasRoudra.md)
     - [Kathryn-Jie](/templates/Kathryn-Jie.md)
     - [Kaustav](/templates/Kaustav.md)
+    - [Kedhareswer](/templates/Kedhareswer.md)
     - [keshavsingh4522](/templates/keshavsingh4522.md)
     - [KevinPatel04](/templates/KevinPatel04.md)
     - [khalby786](/templates/khalby786.md)
