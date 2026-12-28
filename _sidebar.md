@@ -246,6 +246,7 @@
     - [klee1611](/templates/klee1611.md)
     - [kmhmubin](/templates/kmhmubin.md)
     - [KunalRaghav](/templates/KunalRaghav.md)
+    - [kr1shhna](/templates/kr1shhna.md)
     - [krishnadev7](/templates/krishnadev7.md)
   - L
     - [LachlanDev](/templates/LachlanDev.md)
