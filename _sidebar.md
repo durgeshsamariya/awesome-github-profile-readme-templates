@@ -33,6 +33,7 @@
     - [ABSphreak](/templates/ABSphreak.md)
     - [Abdalrahman-Alhamod](/templates/Abdalrahman-Alhamod.md)
     - [acervenky](/templates/acervenky.md)
+    - [ArsinShaabani](/templates/ArsinShaabani.md)
     - [Adam-pw](/templates/Adam-pw.md)
     - [adamalston](/templates/adamalston.md)
     - [Aditya664](/templates/Aditya664.md)
